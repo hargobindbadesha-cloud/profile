@@ -1,0 +1,80 @@
+body {
+  background-color: rgb(0, 0, 0);
+  font-family: 'Hanken Grotesk', sans-serif;
+  margin: 50px;
+}
+
+h1, h2, h3 {
+  color: rgb(0, 0, 0);
+}
+
+.card-white {
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 10px 10px 20px;
+  margin: 50px;
+  font-size: 20px;
+  color: rgb(50, 50, 50);
+  text-align: center;
+  line-height: 50px;
+}
+
+
+.button-website {
+  color: rgb(0, 0, 0);
+  background-color: rgb(255, 255, 255);
+  text-decoration: none;
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.button-website:hover {
+  background-color: rgb(66, 82, 255);
+  border: 2px solid black;
+  color: rgb(255, 209, 200);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .button-website {
+    transition: color 0.2s ease;
+  }
+}
+
+.photo-circle {
+  border-radius: 50%;
+  max-width: 100%;
+  height: auto;
+}
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 0;
+  border-radius: 20px;
+  background-color: rgb(158, 158, 158);
+  box-shadow: 5px 5px 5px rgb(168, 168, 168);
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 20px;
+}
+
+.list-inline {
+  padding: 0;
+}
+
+.list-inline i {
+  font-size: 40px;
+}
+
+@media (max-width: 540px) {
+  body {
+    margin: 10px;
+  }
+
+  .card-white {
+    margin: 20px 10px;
+  }
+}
